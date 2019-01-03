@@ -23,7 +23,27 @@ Processmaker FEEL component uses a specific syntax which is based on the Symphon
 
 `progress >= 25`
 
-## Strings
+## Texts
+
+A text is a series of characters, that can be specified in two different ways:
+
+### Single quoted:
+This way to specify a text is to enclose it in single quotes (the character ').
+
+`'text'`
+
+To specify a literal single quote, escape it with a backslash (\).
+
+`'I\'ll be back'`
+
+To specify a literal backslash, double it (\\)
+
+`'File path C:\\ProcessMaker'`
+
+### Double quoted:
+You could also specify a text enclosing it in double quotes (the character ").
+
+`"text"`
 
 ### Compare a field to a string:
 
@@ -77,7 +97,7 @@ Processmaker FEEL component uses a specific syntax which is based on the Symphon
 
 `group not in restricted_groups`
 
-## Objects
+## Objects and 
 
 ### Access to object properties
 
