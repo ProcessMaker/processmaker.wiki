@@ -36,24 +36,6 @@ Negative number:
 
 `-10`
 
-## Arithmetic Operations:
-
-Sum:
-`Liabilities + Equity`
-
-Subtraction:
-`Revenues – Expenses`
-
-Multiplication:
-`Sales * Profit`
-
-Division:
-`Costs / Price – VCPU`
-
-### Check if a number is in a range
-
-`age in 18..45`
-
 ## Arrays
 
 Is an ordered list of elements (numbers, texts, booleans, objects, ...) separated by commas (,)
@@ -105,6 +87,24 @@ Or operator:
 
 Negation operator:
 `not approved`
+
+## Arithmetic Operations:
+
+Sum:
+`Liabilities + Equity`
+
+Subtraction:
+`Revenues – Expenses`
+
+Multiplication:
+`Sales * Profit`
+
+Division:
+`Costs / Price – VCPU`
+
+### Check if a number is in a range
+
+`age in 18..45`
 
 ## Array operations
 
