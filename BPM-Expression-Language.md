@@ -2,27 +2,6 @@
 
 Processmaker FEEL component uses a specific syntax which is based on the Symphony Expression Language. In this document, you can find all supported syntaxes:
 
-## Comparison Operators
-
-### Equiality
-
-`progress == 100`
-
-### Less than
-`progress < 100`
-
-### Greater than
-
-`progress > 50`
-
-### Less than or equal to
-
-`progress <= 75`
-
-### Greater than or equal to
-
-`progress >= 25`
-
 ## Texts
 
 A text is a series of characters, that can be specified in two different ways:
@@ -45,6 +24,28 @@ You could also specify a text enclosing it in double quotes (the character ").
 
 `"text"`
 
+## Comparison Operators
+
+### Equiality
+
+`progress == 100`
+
+### Less than
+`progress < 100`
+
+### Greater than
+
+`progress > 50`
+
+### Less than or equal to
+
+`progress <= 75`
+
+### Greater than or equal to
+
+`progress >= 25`
+
+
 ### Compare a field to a string:
 
 `color == "lightblue"`
@@ -58,10 +59,30 @@ You could also specify a text enclosing it in double quotes (the character ").
 `firstname ~ " " ~ lastname`
 
 ## Numbers
+Numbers integers or decimals can be specified in decimal base (10)
 
-### Arithmetic Operations:
+`1000`
 
-`value < risk * 5 + base`
+Decimal or floating number
+`100.01`
+
+Negative number:
+
+`-10`
+
+## Arithmetic Operations:
+
+Sum:
+`Liabilities + Equity`
+
+Subtraction:
+`Revenues – Expenses`
+
+Multiplication:
+`Sales * Profit`
+
+Division:
+`Costs / Price – VCPU`
 
 ### Check if a number is in a range
 
