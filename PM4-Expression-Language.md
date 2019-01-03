@@ -106,6 +106,8 @@ Or operator:
 Negation operator:
 `not approved`
 
+## Array operations
+
 ### Check if a value is contained by an array
 
 `group in ["engineering", "marketing"]`
