@@ -99,13 +99,18 @@ For false:
 
 ### Boolean Operations:
 
+And operator:
 `approved and signed`
 
+Or operator:
+`approved or signed`
+
+Negation operator:
 `not approved`
 
-`not (approved or signed)`
-
 ## Arrays
+
+Is an ordered list of elements (numbers, texts, booleans, objects, ...) separated by commas (,)
 
 ### Array of numbers
 `[1, 2, 3, 4]`
@@ -129,16 +134,20 @@ For false:
 
 An object is a composed data type which stores information organized by properties.
 
-For example:
-
 ![](https://github.com/ProcessMaker/bpm/blob/gh-pages/docs/BankAccount.svg)
 
 ### Access to object properties
 
 Properties of an object can be accessed by using the dot (.) 
 
+For example:
+
 `account.number`
 
 `account.type`
 
 `account.balance`
+
+### Object representation
+
+`{number:"23423422918", type:"Checking", balance: 102929000.00}`
