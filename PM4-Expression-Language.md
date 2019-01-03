@@ -89,6 +89,13 @@ Division:
 `age in 18..45`
 
 ## Boolean
+A boolean expresses a truth value (true or false)
+
+For true:
+`true`
+
+For false:
+`false`
 
 ### Boolean Operations:
 
@@ -118,11 +125,20 @@ Division:
 
 `group not in restricted_groups`
 
-## Objects and 
+## Objects 
+
+An object is a composed data type which stores information organized by properties.
+
+For example:
+
+![](https://github.com/ProcessMaker/bpm/blob/gh-pages/docs/BankAccount.svg)
 
 ### Access to object properties
 
-`order.number`
+Properties of an object can be accessed by using the dot (.) 
 
-`order.items`
+`account.number`
 
+`account.type`
+
+`account.balance`
