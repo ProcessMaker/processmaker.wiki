@@ -34,15 +34,16 @@ The client credentials grant is utilized for service to service communication. T
 
 The following steps are used when using the client credentials grant.
 
-1) The client sends a POST request to /oauth/token with the following parameters
-  **grant_type**: client_credentials
-  **client_id**: The numeric ID of the client (Example: 42)
-  **client_secret**: The secret of the client, found in the client list in Auth Clients
-  **scope**: Optional, provide scope to use for the access token used
-1) ProcessMaker will respond to the request with a JSON object that contains the following properties:
-  **token_type**: Bearer
-  **expires_in**: An integer representing the TTL of the access token
-  **access_token**: The access token to use as the Bearer token in future API requests
+#### The client sends a POST request to /oauth/token with the following parameters
+* **grant_type**: client_credentials
+* **client_id**: The numeric ID of the client (Example: 42)
+* **client_secret**: The secret of the client, found in the client list in Auth Clients
+* **scope**: Optional, provide scope to use for the access token used
+
+#### ProcessMaker will respond to the request with a JSON object that contains the following properties:
+* **token_type**: Bearer
+* **expires_in**: An integer representing the TTL of the access token
+* **access_token**: The access token to use as the Bearer token in future API requests
    
 ## Authorization Code Grant
 The authorization code grant type is normally used in interactive user applications. The external application would redirect the user to a ProcessMaker login and grant screen. The user will require logging into ProcessMaker and then authorize access to the external application. The system then provides an access token which can then be used for future API requests and act as that user.
