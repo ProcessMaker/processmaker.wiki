@@ -31,7 +31,6 @@ For client, password and authorization grant types, a application authentication
 ## Client Credentials Grant
 The client credentials grant is utilized for service to service communication. This is used for API calls where user authentication or permission is not necessary.  Only special routes in the API are allowed to be accessed by this method.
 
-
 The following steps are used when using the client credentials grant.
 
 #### The client sends a POST request to /oauth/token with the following parameters
@@ -48,5 +47,32 @@ The following steps are used when using the client credentials grant.
 ## Authorization Code Grant
 The authorization code grant type is normally used in interactive user applications. The external application would redirect the user to a ProcessMaker login and grant screen. The user will require logging into ProcessMaker and then authorize access to the external application. The system then provides an access token which can then be used for future API requests and act as that user.
 
+The following steps are used when using the authorization code grant.
 
+#### The client sends a GET request to /oauth/authorization with the following parameters
+* **client_id**: The numeric ID of the client (Example: 42)
+* **response_type**: code
+* **scope**: Optional, provide scope to use for the access token used
 
+#### ProcessMaker authenticates the user and asks for permission
+ProcessMaker will check to see if the user is currently logged in. If not, they will be asked to login.  Once logged in, they'll be prompted to authorize the external application to access their account. The user most authorize this access in order for the process to continue.
+
+#### ProcessMaker redirects the user to the redirect url configured for the client
+If the user denied access in the previous screen, a url parameter called **error** will be set with the message **access_denied**.
+
+If the user approved access, a url parameter called **code** will be set with the authorization code to exchange for an access token in the next step.
+
+#### Client exchanges the authorizaton code for an api access token
+The client sends a POST request to /oauth/token with the following parameters
+* **grant_type**: authorization_code
+* **client_id**: The numeric ID of the client (Example: 42)
+* **client_secret**: The secret of the client, found in the client list in Auth Clients
+* **redirect_uri**: The redirect url of the client. This MUST match the redirect url specified in the client configuration
+* **response_type**: code
+* **scope**: Optional, provide scope to use for the access token used
+
+#### ProcessMaker will respond to the request with a JSON object that contains the following properties:
+* **token_type**: Bearer
+* **expires_in**: An integer representing the TTL of the access token
+* **access_token**: The access token to use as the Bearer token in future API requests
+* **refresh_token**: The refresh token which can be used to obtain a new access token if the current access token expires
