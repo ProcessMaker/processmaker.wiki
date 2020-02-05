@@ -12,7 +12,7 @@ At the time of writing, importing and exporting data sources is not supported. I
 1. Edit the 'Bulk Approval' process.
 1. Add a 'data connector' node between 'start event' and 'bulk approve form'
 1. In the Configuration, set the Data Connector to the one you created above
-1. In Data Mapping, set a Form Data key 'tasks' with a value 'data'
+1. In Data Mapping, set a Form Data key 'tasks' with a value 'data'. Save the process.
 
 To run the example:
 
@@ -20,5 +20,5 @@ To run the example:
 1. Open the task. Fill out the text and submit.
 1. Do not complete the next 'Approval' task. Leave it in a 'In Progress' state.
 1. Do this for a few more applications.
-1. Start a new 'Bulk Approvals' process and open the task.
+1. Start a new 'Bulk Approvals' request. Wait for the data connector to complete and open the task.
 1. From here, you should see all 'In Progress' applications with the ability to bulk approve or deny them.
