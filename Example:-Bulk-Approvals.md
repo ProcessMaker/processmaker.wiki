@@ -1,5 +1,9 @@
 Here is an example of how to bulk approve a number of pending requests using a separate process.
 
+Note that this relies on these 2 PRs to be merged:
+- https://github.com/ProcessMaker/processmaker/pull/2813
+- https://github.com/ProcessMaker/screen-builder/pull/535
+
 At the time of writing, importing and exporting data sources is not supported. It must be manually added with the steps below.
 
 1. Install package-data-sources
