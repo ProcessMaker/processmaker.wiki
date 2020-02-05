@@ -5,6 +5,6 @@
    - Replace `http://pm.local.processmaker.com` above with your PM4 server.
 1. Import the 2 attached processes. Leave all assignments to defaults
 1. Edit 'Bulk Approval' process.
-1. Add a data source connector between 'start event' and 'bulk approve form'
-1. Set the data source
-1. For Form Data, set a key 'tasks' with a value 'data
+1. Add a 'data connector' node between 'start event' and 'bulk approve form'
+1. In the Configuration, set the Data Connector to the one you created above
+1. In Data Mapping, set a Form Data key 'tasks' with a value 'data'
