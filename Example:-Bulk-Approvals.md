@@ -1,4 +1,4 @@
-Here is an example of how to bulk approve a number of pending requests using a separate process.
+Here is an example of how to bulk approve a number of pending requests using a separate process. This demonstrates data sources, screen builder's loop control, API and the SDK.
 
 Note that this relies on these 2 PRs to be merged:
 - https://github.com/ProcessMaker/processmaker/pull/2813
