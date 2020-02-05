@@ -10,8 +10,8 @@ At the time of writing, importing and exporting data sources is not supported. I
 1. Import these 2 processes from the below zip file. Leave assignments as defaults except you must specify the admin user to run the script task in the Bulk Approval process.
    - [processes.zip](files/processes.zip)
 1. Edit the 'Bulk Approval' process.
-1. Add a 'data connector' node between 'start event' and 'bulk approve form'
-1. In the Configuration, set the Data Connector to the one you created above
+1. Add a Data Connector node between 'start event' and 'bulk approve form' and connect them
+1. In the Configuration, set the Data Connector and Endpoint to the one you created above
 1. In Data Mapping, set a Form Data key 'tasks' with a value 'data'. Save the process.
 
 To run the example:
