@@ -5,7 +5,7 @@
    * `php` https://github.com/ProcessMaker/docker-executor-php/issues/5
    * `lua` https://github.com/ProcessMaker/docker-executor-lua/issues/3
    * `node` https://github.com/ProcessMaker/docker-executor-node/pull/3
-   * `python`
+   * `python` - No PR, updated on develop
    * `java`
    * `csharp`
 
