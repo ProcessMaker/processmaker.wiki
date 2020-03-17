@@ -9,7 +9,7 @@ The following PRs must be merged
 * CSharp
 
 ### Testing
-* Verify that base images were automatically built and deployed to docker hub as processmaker4/executor-*
+* Verify that base images were automatically built and deployed to docker hub as processmaker4/executor-{lang}
 
 ## Usage
 In an instance of PM4, click on Admin on the top menu, then Script Executors on the side menu.
