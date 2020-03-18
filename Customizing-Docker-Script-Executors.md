@@ -26,6 +26,8 @@ How to use video: https://drive.google.com/file/d/1-Rueb-xCwRL8sDg9HTJWU2lJ45YLJ
 ## Usage
 In an instance of PM4, click on Admin on the top menu, then Script Executors on the side menu.
 
+Add any docker commands to customize the executor. For example, in the PHP script executor, you can add the google api by adding the line `RUN composer require google/apiclient:^2.0`
+
 ### Known Issues
 - C# SDK will not build. FilesApi.cs and RequestFilesApi.cs are attempting to send a `List<System.IO.Stream>` to `ParameterToFile()` which only accepts `System.IO.Stream`. I don't know if this is an annotation problem or a bug in openapi. SDK has been commented out in the default dockerfile for the csharp package. Issue to enable it later: https://github.com/ProcessMaker/docker-executor-csharp/issues/1
 - SDK Builder is using openapitools/openapi-generator-cli:v4.2.2 (set in ProcessMaker/BuildSdk.php). v4.2.3 is available but breaks the Java sdk. (v4.2.3 does not seem to fix the above C# issue anyway)
