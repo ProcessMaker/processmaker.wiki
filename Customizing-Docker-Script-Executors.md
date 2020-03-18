@@ -6,7 +6,7 @@
    * `lua` https://github.com/ProcessMaker/docker-executor-lua/issues/3
    * `node` https://github.com/ProcessMaker/docker-executor-node/pull/3
    * `python` - No PR, updated on develop
-   * `java`
+   * `java` https://github.com/ProcessMaker/docker-executor-java/pull/2
    * `csharp`
 
 1. Put php, lua, and node on Packagist. Republish the others.
