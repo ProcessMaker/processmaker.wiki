@@ -1,4 +1,7 @@
 Issue: https://github.com/ProcessMaker/processmaker/issues/2887
+
+How to use video: https://drive.google.com/file/d/1-Rueb-xCwRL8sDg9HTJWU2lJ45YLJx1D/view?usp=sharing
+
 ## Deployment
 
 1. The following PRs must be merged
