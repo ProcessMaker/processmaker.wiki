@@ -1,7 +1,8 @@
+Issue: https://github.com/ProcessMaker/processmaker/issues/2887
 ## Deployment
 
 1. The following PRs must be merged
-   * Core (Issue, no PR yet): https://github.com/ProcessMaker/processmaker/issues/2887
+   * Core: https://github.com/ProcessMaker/processmaker/pull/2971
    * `php` https://github.com/ProcessMaker/docker-executor-php/issues/5
    * `lua` https://github.com/ProcessMaker/docker-executor-lua/issues/3
    * `node` https://github.com/ProcessMaker/docker-executor-node/pull/3
