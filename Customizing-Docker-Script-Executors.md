@@ -6,7 +6,7 @@ Video: https://drive.google.com/file/d/1RTh4I8SzF8XjrFXBZJB7ZU1XOQmUGKrW/view
 
 1. The following PRs must be merged
    * Core: https://github.com/ProcessMaker/processmaker/pull/2971
-   * `php` https://github.com/ProcessMaker/docker-executor-php/issues/5
+   * `php` https://github.com/ProcessMaker/docker-executor-php/pull/6
    * `lua` https://github.com/ProcessMaker/docker-executor-lua/issues/3
    * `node` https://github.com/ProcessMaker/docker-executor-node/pull/3
    * `python` - No PR, updated on develop
