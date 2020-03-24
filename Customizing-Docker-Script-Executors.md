@@ -15,6 +15,8 @@ Video: https://drive.google.com/file/d/1RTh4I8SzF8XjrFXBZJB7ZU1XOQmUGKrW/view
 
 1. Put php, lua, and node on Packagist. Republish the others.
 
+1. Update composer.json versions for php, lua, node after published to packagist.
+
 ## On the servers after code is updated to 4.0.4:
 1. Core now has 3 new packages specified in composer.json: 'docker-executor-php', 'docker-executor-lua', 'docker-executor-node'
 1. Run `composer install` to get these new packages installed.
