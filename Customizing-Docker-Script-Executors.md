@@ -1,6 +1,6 @@
 Issue: https://github.com/ProcessMaker/processmaker/issues/2887
 
-How-to video: https://drive.google.com/file/d/1-Rueb-xCwRL8sDg9HTJWU2lJ45YLJx1D/view?usp=sharing
+Video: https://drive.google.com/file/d/1RTh4I8SzF8XjrFXBZJB7ZU1XOQmUGKrW/view
 
 ## Deployment
 
