@@ -20,6 +20,8 @@ Video: https://drive.google.com/file/d/1RTh4I8SzF8XjrFXBZJB7ZU1XOQmUGKrW/view
 1. Remove "Temporary until packages are deployed" commands in .circleci/config.yml
 
 ## On the servers after code is updated to 4.0.4:
+1. Make sure the data sources and saved search packages are the newest versions.
+1. Clear cache `php artisan optimize:clear`
 1. Core now has 3 new packages specified in composer.json: 'docker-executor-php', 'docker-executor-lua', 'docker-executor-node'
 1. Run `composer install` to get these new packages installed.
 1. Run the installers for each installed language. At a minimum, that will be php, lua, and node. Check if the instance has other `docker-executor-*` packages installed. The installer will need to get run for each installed language.
