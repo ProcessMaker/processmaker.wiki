@@ -1,5 +1,5 @@
 ## External Coding Standards
-ProcessMaker follows the [PSR-1](https://www.php-fig.org/psr/psr-1/) and [PSR-12](https://www.php-fig.org/psr/psr-12/) PHP coding standards. Though we follow the entirety of these standards, the most important of these as well as ProcessMaker's own guidelines are summarized below.
+ProcessMaker follows the [PSR-1](https://www.php-fig.org/psr/psr-1/) and [PSR-12](https://www.php-fig.org/psr/psr-12/) PHP coding standards. Though we adhere to the entirety of these standards, the most important of these as well as ProcessMaker's own guidelines are summarized below.
 
 ## ProcessMaker PHP Coding Standards
 
