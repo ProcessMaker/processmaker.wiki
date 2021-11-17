@@ -1,1 +1,4 @@
-Hello world.
+## External Coding Standards
+ProcessMaker follows the following external coding standards:
+- [PSR-1](https://www.php-fig.org/psr/psr-1/)
+- [PSR-2](https://www.php-fig.org/psr/psr-2/)
