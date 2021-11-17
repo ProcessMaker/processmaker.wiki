@@ -1,1 +1,1 @@
-Welcome to the bpm wiki!
+Welcome to the ProcessMaker 4 wiki!
