@@ -31,7 +31,7 @@ ProcessMaker follows the [PSR-1](https://www.php-fig.org/psr/psr-1/) and [PSR-12
 
   - The `var` keyword **MUST NOT** be used to declare a property.
 
-- Methods and Functions ([4.3](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-12-extended-coding-style-guide.md#43-properties-and-constants))
+- Methods and Functions ([4.4](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-12-extended-coding-style-guide.md#44-methods-and-functions))
   
   - Visibility **MUST** be declared on all methods.
   
