@@ -7,7 +7,7 @@ ProcessMaker follows the [PSR-1](https://www.php-fig.org/psr/psr-1/) and [PSR-12
 
   - For the sake of readability, shorthand comparisons using ternary operators **MUST NOT** be used.
 
-- Files ([PSR-12](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-12-extended-coding-style-guide.md#22-files))
+- Files ([2.2](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-12-extended-coding-style-guide.md#22-files))
 
   - All PHP files **MUST** use the Unix LF (linefeed) line ending only.
 
@@ -15,15 +15,15 @@ ProcessMaker follows the [PSR-1](https://www.php-fig.org/psr/psr-1/) and [PSR-12
 
   - The closing `?>` tag **MUST** be omitted from files containing only PHP.
 
-- Indenting ([PSR-12](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-12-extended-coding-style-guide.md#24-indenting))
+- Indenting ([2.4](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-12-extended-coding-style-guide.md#24-indenting))
 
   - Code **MUST** use an indent of 4 spaces for each indent level, and **MUST NOT** use tabs for indenting.
 
-- Using Traits ([PSR-12](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-12-extended-coding-style-guide.md#42-using-traits))
+- Using Traits ([4.2](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-12-extended-coding-style-guide.md#42-using-traits))
 
   - Each individual trait that is imported into a class **MUST** be included one-per-line and each inclusion **MUST** have its own use import statement.
 
-- Properties and Constants ([PSR-12](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-12-extended-coding-style-guide.md#43-properties-and-constants))
+- Properties and Constants ([4.3](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-12-extended-coding-style-guide.md#43-properties-and-constants))
 
   - Visibility **MUST** be declared on all properties.
 
@@ -31,7 +31,7 @@ ProcessMaker follows the [PSR-1](https://www.php-fig.org/psr/psr-1/) and [PSR-12
 
   - The `var` keyword **MUST NOT** be used to declare a property.
 
-- Methods and Functions ([PSR-12](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-12-extended-coding-style-guide.md#43-properties-and-constants))
+- Methods and Functions ([4.3](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-12-extended-coding-style-guide.md#43-properties-and-constants))
   
   - Visibility **MUST** be declared on all methods.
   
