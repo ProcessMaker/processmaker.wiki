@@ -36,7 +36,7 @@ For Vue-specific code, we adhere to the [Vue Style Guide](https://vuejs.org/v2/s
 
   - The `var` keyword **MUST NOT** be used to declare a property.
 
-  - Do not use typed properties on classes as they are only [only supported in PHP 7.4 or greater. ](https://wiki.php.net/rfc/typed_properties_v2).
+  - Do not use typed properties on classes as they are only [only supported in PHP 7.4 or greater](https://wiki.php.net/rfc/typed_properties_v2).
 
 - Methods and Functions ([4.4](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-12-extended-coding-style-guide.md#44-methods-and-functions))
   
