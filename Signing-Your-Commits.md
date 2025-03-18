@@ -32,7 +32,8 @@ Replace `~/.ssh/id_ed25519.pub` with your actual public key path if different.
 
 Ensure your SSH public key is added to your GitHub account:
 - Go to **GitHub Settings → SSH and GPG keys**.
-- Click **New SSH Key** and paste your public key.
+- Click **New SSH Key** and paste your public key. 
+  - (Make sure you select "Authentication Key" in the "Key Type" dropdown)
 - Confirm the key is added and marked as "verified."
 
 ### Step 4: Test Your Commit Signing
